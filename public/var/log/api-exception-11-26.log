@@ -1,0 +1,30 @@
+[2025-11-26 14:16:23] 
+line: 145
+file: D:\#wizardApp\src\Helper\EntityCloner\EntityFieldsTrait.php
+message: Call to undefined method App\Entity\EntityField::setHasIs()
+trace: #0 D:\#wizardApp\src\Service\WizardService.php(114): App\Service\WizardService->saveEntityFields(Object(App\Entity\Entity))
+#1 D:\#wizardApp\src\Service\WizardService.php(79): App\Service\WizardService->upsertWizard(Object(App\Entity\Wizard), Object(App\API\Wizard\Wizard))
+#2 D:\#wizardApp\src\Controller\WizardController.php(61): App\Service\WizardService->createWizard(Object(App\API\Wizard\Wizard))
+#3 D:\#wizardApp\vendor\symfony\http-kernel\HttpKernel.php(183): App\Controller\WizardController->createWizard(Object(App\API\Wizard\Wizard))
+#4 D:\#wizardApp\vendor\symfony\http-kernel\HttpKernel.php(76): Symfony\Component\HttpKernel\HttpKernel->handleRaw(Object(Symfony\Component\HttpFoundation\Request), 1)
+#5 D:\#wizardApp\vendor\symfony\http-kernel\Kernel.php(182): Symfony\Component\HttpKernel\HttpKernel->handle(Object(Symfony\Component\HttpFoundation\Request), 1, true)
+#6 D:\#wizardApp\vendor\symfony\runtime\Runner\Symfony\HttpKernelRunner.php(35): Symfony\Component\HttpKernel\Kernel->handle(Object(Symfony\Component\HttpFoundation\Request))
+#7 D:\#wizardApp\vendor\autoload_runtime.php(29): Symfony\Component\Runtime\Runner\Symfony\HttpKernelRunner->run()
+#8 D:\#wizardApp\public\index.php(5): require_once('D:\\#wizardApp\\v...')
+#9 {main}
+
+[2025-11-26 14:18:29] 
+line: 145
+file: D:\#wizardApp\src\Helper\EntityCloner\EntityFieldsTrait.php
+message: Call to undefined method App\Entity\EntityField::setHasIs()
+trace: #0 D:\#wizardApp\src\Service\WizardService.php(114): App\Service\WizardService->saveEntityFields(Object(App\Entity\Entity))
+#1 D:\#wizardApp\src\Service\WizardService.php(79): App\Service\WizardService->upsertWizard(Object(App\Entity\Wizard), Object(App\API\Wizard\Wizard))
+#2 D:\#wizardApp\src\Controller\WizardController.php(61): App\Service\WizardService->createWizard(Object(App\API\Wizard\Wizard))
+#3 D:\#wizardApp\vendor\symfony\http-kernel\HttpKernel.php(183): App\Controller\WizardController->createWizard(Object(App\API\Wizard\Wizard))
+#4 D:\#wizardApp\vendor\symfony\http-kernel\HttpKernel.php(76): Symfony\Component\HttpKernel\HttpKernel->handleRaw(Object(Symfony\Component\HttpFoundation\Request), 1)
+#5 D:\#wizardApp\vendor\symfony\http-kernel\Kernel.php(182): Symfony\Component\HttpKernel\HttpKernel->handle(Object(Symfony\Component\HttpFoundation\Request), 1, true)
+#6 D:\#wizardApp\vendor\symfony\runtime\Runner\Symfony\HttpKernelRunner.php(35): Symfony\Component\HttpKernel\Kernel->handle(Object(Symfony\Component\HttpFoundation\Request))
+#7 D:\#wizardApp\vendor\autoload_runtime.php(29): Symfony\Component\Runtime\Runner\Symfony\HttpKernelRunner->run()
+#8 D:\#wizardApp\public\index.php(5): require_once('D:\\#wizardApp\\v...')
+#9 {main}
+

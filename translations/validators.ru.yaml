@@ -1,0 +1,6 @@
+Operator not allowed: Недопустимый оператор
+A group must contain at least one condition: Группа должна содержать как минимум одно условие
+The field name field must not be empty: Поле названия * - обязательно для заполнения
+The field select field must not be empty: Поле вывода * - обязательно для заполнения
+This value should not be blank: Это значение не должно быть пустым
+This is a prohibited type: Это запрещенный тип

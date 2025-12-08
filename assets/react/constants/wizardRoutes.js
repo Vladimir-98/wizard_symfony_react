@@ -1,0 +1,9 @@
+export const WIZARD = 'wizard';
+export const WIZARD_GET = 'get';
+export const WIZARD_SAVE = 'save';
+export const WIZARD_UPDATE = 'update';
+export const WIZARD_CHART_DATA = 'chart/get';
+export const WIZARD_GET_SETTINGS = 'settings';
+export const WIZARD_EDIT_CHART_TYPE = 'chart/edit';
+export const WIZARD_EDIT_CONDITIONS = 'conditions/edit';
+export const WIZARD_CONDITION_DELETE = 'condition/delete';
